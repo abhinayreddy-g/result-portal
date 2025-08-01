@@ -1,7 +1,7 @@
 body {
   font-family: 'Segoe UI', sans-serif;
   padding: 40px;
-  margin: 0;
+  margin: 5;
   animation: bodyColorChange 6s infinite; /* Apply the background color change for body */
 }
 
