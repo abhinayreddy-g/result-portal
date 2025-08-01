@@ -1,0 +1,122 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    padding: 40px;
+    margin: 5;
+    animation: bodyColorChange 6s infinite; /* Apply the background color change for body */
+  }
+  
+  @keyframes bodyColorChange {
+    0% {
+      background: linear-gradient(to right, #e0eafc, #cfdef3); /* Initial body background */
+      color: #333;
+    }
+    25% {
+      background: linear-gradient(to right, #ff9a9e, #ba5f46); /* Pink gradient */
+      color: #2c3e50;
+    }
+    50% {
+      background: linear-gradient(to right, #84fab0, #40a6d9); /* Green to blue gradient */
+      color: #2c3e50;
+    }
+    75% {
+      background: linear-gradient(to right, #f6d365, #e37759); /* Yellow to orange */
+      color: #333;
+    }
+    100% {
+      background: linear-gradient(to right, #a0b5de, #41546f); /* Back to initial */
+      color: #333;
+    }
+  }
+  
+  .container {
+    background-color: #333; /* Dark background for inner container */
+    color: #f5f5f5; /* Light text color for readability */
+    padding: 30px 20px;
+    border-radius: 16px;
+    width: 95%;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    animation: containerColorChange 6s infinite; /* Apply the background color change for the inner container */
+  }
+  
+  @keyframes containerColorChange {
+    0% {
+      background-color: #333; /* Dark color */
+    }
+    25% {
+      background-color: #444; /* Darker shade */
+    }
+    50% {
+      background-color: #555; /* Slightly lighter shade */
+    }
+    75% {
+      background-color: #666; /* Even lighter dark shade */
+    }
+    100% {
+      background-color: #333; /* Back to initial dark color */
+    }
+  }
+  
+  button {
+    padding: 12px 24px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-left: 8px;
+  }
+  
+  
+  button:hover {
+    background-color: #357ab8;
+  }
+  
+  #result {
+    margin-top: 30px;
+    text-align: left;
+    color: inherit; /* Inherit text color from body */
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  }
+  
+  th, td {
+    padding: 12px 16px;
+    text-align: left;
+    color: inherit; /* Inherit text color from body */
+  }
+  
+  th {
+    background-color: #4a90e2;
+    color: white;
+  }
+  
+  tr:nth-child(even) {
+    background-color: #444; /* Darker background for even rows */
+  }
+  
+  tr:nth-child(odd) {
+    background-color: #555; /* Slightly lighter background for odd rows */
+  }
+  
+  tr:hover {
+    background-color: #666; /* Darker background for hover effect */
+    color: #fff; /* Ensure text is readable */
+  }
+  
+  p {
+    margin: 10px 0;
+    color: inherit; /* Inherit text color from body */
+  }
+  
